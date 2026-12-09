@@ -352,7 +352,7 @@ _Assuming you have the `Project__c` and `Project_Task__c` custom objects, plus s
 | Card Object API Name          | Project_Task\_\_c                                     |
 | Child Relationship Name       | Project_Tasks\_\_r                                    |
 | Grouping Field API Name       | Status\_\_c                                           |
-| Card Field API Names          | Name, Priority**c, Size**c, Due_Date\_\_c, Owner.Name |
+| Card Field API Names          | Name, Priority\_\_c, Size\_\_c, Due_Date\_\_c, Owner.Name |
 | Card Field Icons              | list, priority, 🧠, date_time, 🧒                     |
 | Card Records WHERE Clause     | IsClosed = false                                      |
 | Filter Field API Names        | Status, Priority, Origin                              |
